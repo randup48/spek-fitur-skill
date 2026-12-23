@@ -56,6 +56,12 @@ Skill ini ada di antara **product-design** (kenapa dan strukturnya) dan pembangu
 atau memakai kata kabur, tidak ada jalur gagal, endpoint tanpa daftar error, dan status "disetujui" padahal masih ada pertanyaan yang memblokir.
 `node scripts/selftest.mjs` wajib lulus setelah script diubah. Script memeriksa bentuk; isi yang salah tetap harus dibaca.
 
+## Dasar keputusan
+[dasar.md](reference/dasar.md) mencatat sumber tiap aturan, kekuatan buktinya (**A** standar · **B** riset · **C** panduan ahli · **D** pendapat), dan batasnya.
+- Mengusulkan sesuatu yang mengubah hasil → sebut dasarnya dan tingkatnya. Tingkat D ditawarkan sebagai pilihan, tidak disebut aturan.
+- Keputusan baru yang belum ada di sana → cari sumbernya dulu, termasuk yang membantah. Tidak ketemu → bilang terus terang bahwa itu pendapat.
+- Jangan pernah mengarang sumber, angka, atau kutipan.
+
 ## Referensi
 | File | Baca saat |
 |---|---|
